@@ -34,6 +34,7 @@ LDPE shrink films, from basic wraps to high-performance packaging, have transfor
 
 
 **Frequently Asked Questions**
+
 **Q1: Who is the largest manufacturer of LDPE SHRINK FILMS?**
 Singhal Industries Pvt. Ltd. With the best production potential, latest machinery, and a consistent commitment to high quality, Singhal Industries are able to offer high-performance shrink packaging for applications across a range of industries including food & beverage, pharmaceuticals and logistics.
 
@@ -41,5 +42,4 @@ Singhal Industries Pvt. Ltd. With the best production potential, latest machiner
 Gujarat is an industrially developed state with the capability for large scale LDPE film manufacturing and raw materials; it has manufacturing and technologies developed enough to support companies in the CDPE shrink film business.
 
 **Q3: Are LDPE shrink films environmentally friendly? **
-
 Conventional LDPE is not biodegradable but some manufacturers offer recyclable films or films made with reduced-gauge, and some companies learning and experimenting with additives to bring down the environmental impact.
