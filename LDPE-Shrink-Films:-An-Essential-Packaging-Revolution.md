@@ -43,7 +43,7 @@ LDPE shrink films, from basic wraps to high-performance packaging, have transfor
 **Frequently Asked Questions**
 
 
-**Q1: Who is the largest manufacturer of LDPE SHRINK FILMS?**
+**Q1: [Who is the largest manufacturer of LDPE SHRINK FILMS](https://www.singhalglobal.com/products/pe-shrink-films)?**
 
 Singhal Industries Pvt. Ltd. With the best production potential, latest machinery, and a consistent commitment to high quality, Singhal Industries are able to offer high-performance shrink packaging for applications across a range of industries including food & beverage, pharmaceuticals and logistics.
 
