@@ -43,6 +43,6 @@ Singhal Industries Pvt. Ltd. With the best production potential, latest machiner
 
 Gujarat is an industrially developed state with the capability for large scale LDPE film manufacturing and raw materials; it has manufacturing and technologies developed enough to support companies in the CDPE shrink film business.
 
-**Q3: Are LDPE shrink films environmentally friendly? **
+**Q3: Are LDPE shrink films environmentally friendly?**
 
 Conventional LDPE is not biodegradable but some manufacturers offer recyclable films or films made with reduced-gauge, and some companies learning and experimenting with additives to bring down the environmental impact.
